@@ -1,0 +1,86 @@
+[
+  {
+    "id": "t1",
+    "name": "T1-10Lx256D",
+    "source": "https://huggingface.co/LeelaChessZero/T1-10Lx256D",
+    "revision": "391f44f1e3688c266383f4f48b178557d28b09f6",
+    "path": "weights/chessformer/t1-256x10-distilled-swa-2432500.pb.gz",
+    "bytes": 37118673,
+    "sha256": "bc27a6cae8ad36f2b9a80a6ad9dabb0d6fda25b1e7f481a79bc359e14f563406",
+    "architecture": "Lc0 Transformer · Smolgen / GAB · Attention Policy",
+    "training": "distilled (SWA)",
+    "license": "unknown",
+    "layers": 10,
+    "hidden": 256,
+    "heads": 8,
+    "parameters": 20198188,
+    "backends": [
+      "cuda-fp16"
+    ],
+    "test": "pending",
+    "network_format": 4
+  },
+  {
+    "id": "t512",
+    "name": "T1-512Dx15L",
+    "source": "https://huggingface.co/LeelaChessZero/t1-512dx15l",
+    "revision": "ebcd595f3df81d0451247523055adc5ed46e3046",
+    "path": "weights/chessformer/t1-512x15x8h-distilled-swa-3395000.pb.gz",
+    "bytes": 149758071,
+    "sha256": "1fdb1519e5b02e03f1d9201ec8eb95f640e32cc6459a4f14c0eab6890dc097e8",
+    "architecture": "Lc0 Transformer · Smolgen / GAB · Attention Policy",
+    "training": "distilled (SWA)",
+    "license": "unknown",
+    "layers": 15,
+    "hidden": 512,
+    "heads": 8,
+    "parameters": 82573100,
+    "backends": [
+      "cuda-fp16"
+    ],
+    "test": "pending",
+    "network_format": 4
+  },
+  {
+    "id": "bt3",
+    "name": "BT3",
+    "source": "https://huggingface.co/LeelaChessZero/BT3",
+    "revision": "a86df6b76bcaea82b5978b3fa3c98ad276b95249",
+    "path": "weights/chessformer/BT3-768x15x24h-swa-2790000.pb.gz",
+    "bytes": 190937780,
+    "sha256": "e3067757d1fc2dfc66947b21d15ace0cedf4c54254fc1de83d77c378a3e8b8e1",
+    "architecture": "Lc0 Transformer · Smolgen / GAB · Attention Policy",
+    "training": "unknown",
+    "license": "unknown",
+    "layers": 15,
+    "hidden": 768,
+    "heads": 24,
+    "parameters": 105501810,
+    "backends": [
+      "cuda-fp16"
+    ],
+    "test": "pending",
+    "network_format": 6
+  },
+  {
+    "id": "bt4",
+    "name": "BT4 / Leela-CF",
+    "source": "https://huggingface.co/LeelaChessZero/BT4",
+    "revision": "e400dc90341b031ee57508b7fe091cc259edb57b",
+    "path": "weights/chessformer/BT4-1024x15x32h-swa-6147500.pb.gz",
+    "bytes": 335897546,
+    "sha256": "66e6c1b5308c34230801dc171df580d7a66ec916dc2211246a485ef8e545c67e",
+    "architecture": "Lc0 Transformer · Smolgen / GAB · Attention Policy",
+    "training": "Leela self-play distillation (SWA)",
+    "license": "unknown",
+    "layers": 15,
+    "hidden": 1024,
+    "heads": 32,
+    "parameters": 191303916,
+    "backends": [
+      "cuda-fp16"
+    ],
+    "test": "pending",
+    "network_format": 6
+  }
+]

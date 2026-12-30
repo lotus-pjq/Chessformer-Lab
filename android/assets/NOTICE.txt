@@ -1,0 +1,13 @@
+完全离线 · T1-10Lx256D
+点棋子再点目标格，或直接拖动。新对局可选执白、执黑或双方自由走棋。分析只显示推荐箭头，不自动落子。悔棋通常回退到你上次走棋前。改走新变化会覆盖后续走法。当前棋局自动保存在应用内。
+
+数值按搜索开始时的行棋方显示，单位为兵，# 表示将死。胜、和、负是模型估计。节点数由引擎返回。三次重复或五十回合自动判和。长时间搜索时请留意温度。切入后台会释放引擎，回到前台会重新计算电脑回合。
+
+本应用代码使用 GPL v3 或更新版本。引擎为 Leela Chess Zero v0.32.1（The LCZero Authors，GPL v3+）。从官方 Android 包提取 ARM64 ELF，去掉默认网络附件，代码段未修改。运行时通过本地 UCI 进程使用 Eigen 或 OpenBLAS。GPL 全文见 assets/COPYING.txt，原作者名单见 https://github.com/LeelaChessZero/lc0/blob/v0.32.1/AUTHORS。
+https://github.com/LeelaChessZero/lc0/tree/v0.32.1
+
+棋子设计 Cburnett，经 python-chess 1.11.2 提取和栅格化，GPL v3+。
+https://github.com/niklasf/python-chess
+
+权重为 LeelaChessZero/T1-10Lx256D，需在本地准备。独立授权未确认，仅供个人本机使用，请勿公开分发含权重的安装包。
+https://huggingface.co/LeelaChessZero/T1-10Lx256D

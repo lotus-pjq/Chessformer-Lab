@@ -1,0 +1,24 @@
+{
+  "lc0": {
+    "version": "0.32.1",
+    "url": "https://github.com/LeelaChessZero/lc0/releases/download/v0.32.1/lc0-v0.32.1-windows-gpu-nvidia-cuda12.zip",
+    "sha256": "8d0ce17676eb15e303bea9e790742d31c94ce5d24107f6187adc58e820f6d2f7",
+    "exe": "engines/lc0/lc0.exe",
+    "license": "GPL-3.0 with CUDA exception",
+    "backend": "cuda-fp16"
+  },
+  "stockfish": {
+    "version": "19",
+    "url": "https://github.com/official-stockfish/Stockfish/releases/download/sf_19/stockfish-windows-x86-64-universal.zip",
+    "sha256": "3c8bf1f9ea66a09350a40df4f632288285ac206d99f33ab5842c408fc30b48a7",
+    "exe": "engines/stockfish/stockfish.exe",
+    "license": "GPL-3.0"
+  },
+  "fastchess": {
+    "version": "1.8.3-alpha",
+    "url": "https://github.com/Disservin/fastchess/releases/download/v1.8.3-alpha/fastchess-windows-x86-64.zip",
+    "sha256": "e4c66cceec4122d0638022da55e6841487a1dd9a4819685893749dbd7c645033",
+    "exe": "engines/fastchess/fastchess.exe",
+    "license": "MIT"
+  }
+}
